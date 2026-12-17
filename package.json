@@ -1,0 +1,14 @@
+{
+  "name": "formise-chrome-extension",
+  "version": "1.0.0",
+  "description": "Formise — Zero-Upload PDF Toolkit (Manifest V3 Chrome Extension)",
+  "type": "module",
+  "private": true,
+  "author": "Leon Varga <hello@contextcat.app>",
+  "license": "MIT",
+  "homepage": "https://formise.app/tools",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build": "bash scripts/build-zip.sh"
+  }
+}
